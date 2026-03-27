@@ -27,7 +27,7 @@
     "@smithery/sdk": "^3.0.1",
     "csv-writer": "^1.6.0",
     "express": "^5.2.1",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "html-pdf-node": "^1.0.7",
     "isomorphic-fetch": "^3.0.0",
     "moment": "^2.29.4",
